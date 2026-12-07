@@ -1,0 +1,4 @@
+/build/
+/.proxy-cache/
+__pycache__/
+*.pyc
